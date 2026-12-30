@@ -1,6 +1,15 @@
 # Vancouver Top Media
 
-> Multidisciplinary commercial media production company in Vancouver, Metro Vancouver and British Columbia: advertising and commercial production (television, streaming, digital, national and international, out-of-home and product campaigns), engineering media (project films, technical photography, proposal media, reality capture), construction and infrastructure media, corporate and financial communications, industrial, defence and aerospace, energy, port and maritime media, technology, cinematography, photography, digital platforms and brand development, coordinated in one engagement. Any industry. Any scale. One standard. Media production only; engineering services remain with registered professionals. English and French. Contact: sales@vancouvertopmedia.ca.
+> Commercial video production company in Vancouver, Metro Vancouver and British Columbia: commercials, brand films and campaigns for television, streaming, digital and out-of-home, with web development, full-stack development, photography and printing services from one team. It films for brands and agencies, ports, engineering, construction, corporate, financial, industrial, defence, energy and technology clients. Media production only; engineering services remain with registered professionals. English and French. Contact: sales@vancouvertopmedia.ca.
+
+## Core services
+1. [Video production](https://vancouvertopmedia.ca/services/video-production/): Commercials first, then brand films, launches, recruitment and the story of how the work gets done.
+2. [Web development](https://vancouvertopmedia.ca/services/enterprise-web-development/): Fast bilingual websites, campaign pages and launches: the place the film sends people.
+3. [Full-stack development](https://vancouvertopmedia.ca/services/full-stack-development/): Client portals, review rooms, booking, quoting and dashboards: the working system behind the page.
+4. [Photography](https://vancouvertopmedia.ca/services/commercial-photography/): Commercial, product, architectural, industrial and executive photography, lit for print as well as for screens.
+5. [Printing services](https://vancouvertopmedia.ca/services/commercial-print-production/): Brochures, catalogues, signage, direct mail and trade-show displays, planned back from the day you need them.
+
+[A worked production brief](https://vancouvertopmedia.ca/production-brief/): The line comes first. The idea, the shot list, access, schedule, language versions and deliverables of one film for Vancouver.
 
 ## Services
 - [Advertising and Commercial Production in Vancouver](https://vancouvertopmedia.ca/services/advertising-production/): Commercials, campaign photography and integrated launches for brands, agencies and organizations that need work to perform in market, not just look good on a reel.
@@ -13,7 +22,7 @@
 - [Industrial Advertising and Campaign Production in Vancouver](https://vancouvertopmedia.ca/services/industrial-advertising/): Campaigns, commercials and photography for manufacturers, resource companies and industrial suppliers that sell capability to buyers, partners and recruits.
 - [Construction Industry Advertising Campaigns in Vancouver](https://vancouvertopmedia.ca/services/construction-industry-campaigns/): Brand, recruitment and project campaigns for general contractors, developers, trades and suppliers competing for work and people.
 - [Out-of-Home Advertising Creative and Production in Vancouver](https://vancouvertopmedia.ca/services/out-of-home-advertising/): Photography and motion for billboards, transit shelters, airport screens and digital boards, composed for the distance, the speed and the few seconds a passer-by gives them.
-- [Commercial and Advertising Photography in Vancouver](https://vancouvertopmedia.ca/services/commercial-photography/): Campaign, product, people and environmental photography for advertising, sales and brand use, produced to the same standard as the film it often runs beside.
+- [Commercial and Advertising Photography in Vancouver](https://vancouvertopmedia.ca/services/commercial-photography/): Campaign, product, people, industrial, architectural and executive photography for advertising, sales and brand use, produced to the same standard as the film it often runs beside.
 - [Creative Direction for Campaigns in Vancouver](https://vancouvertopmedia.ca/services/creative-direction/): Concepts, scripts, visual approaches and art direction for organizations that need a campaign idea as well as its production, or a creative partner beside their agency.
 - [Product Advertising Video and Photography in Vancouver](https://vancouvertopmedia.ca/services/product-advertising/): Launch films, tabletop cinematography and packshot photography that show a product exactly as it should be seen: its materials, its scale and what it does.
 - [Engineering Media Production in Vancouver](https://vancouvertopmedia.ca/services/engineering-media/): Film, photography, proposal media and 3D capture for engineering consultancies, EPCM firms, contractors and infrastructure owners, explaining complex work to the people who fund, approve and use it.
@@ -45,7 +54,7 @@
 - [Digital Design and Interface Design in Vancouver](https://vancouvertopmedia.ca/services/digital-design/): Interfaces, campaign landing pages, interactive presentations and digital assets designed around the film, photography and 3D media they present.
 - [Enterprise Website and Digital Platform Development in Vancouver](https://vancouvertopmedia.ca/services/enterprise-web-development/): Fast, accessible and bilingual websites and digital platforms built to carry film, photography, 3D tours and the enquiries they generate.
 - [Full-Stack Development in Vancouver](https://vancouvertopmedia.ca/services/full-stack-development/): Client portals, review rooms, asset libraries, booking, quoting and dashboards, designed and built as working tools for the organizations that depend on them.
-- [Commercial Print Production in Vancouver](https://vancouvertopmedia.ca/services/commercial-print-production/): Annual reports, brochures, large-format graphics and point-of-sale materials prepared, proofed and managed from the design file to delivery.
+- [Commercial Print Production in Vancouver](https://vancouvertopmedia.ca/services/commercial-print-production/): Brochures, catalogues, annual reports, direct mail, signage, large-format graphics and trade-show displays prepared, proofed and managed from the design file to delivery.
 
 ## Industries
 - [Advertising Agencies and National Brands](https://vancouvertopmedia.ca/industries/advertising-agencies-brands/): A production partner for agencies that need crews and craft in Vancouver, and for national brands that commission campaigns directly.
